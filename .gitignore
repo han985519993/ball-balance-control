@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 采集数据 / 输出 ----
+data/
+*.csv
+
+# ---- Keil MDK 构建产物 ----
+Build/
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.lst
+*.htm
+*.build_log.htm
+*.uvguix.*
+*.uvoptx
+RTE/
+DebugConfig/
+JLinkLog.txt
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 临时文件 ----
+*.bak
+*.tmp
+*.log
